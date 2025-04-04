@@ -3,7 +3,7 @@
 
 [Login](https://github.com/RayLab-KGI/ASPredFE/wiki/Login)
 
-[Navigation](https://github.com/ToyokoLabs/aspredFE/wiki/Navigation)
+[Navigation](https://github.com/RayLab-KGI/ASPredFE/wiki/Navigation)
 
 [Submit Sequences](https://github.com/ToyokoLabs/aspredFE/wiki/Submit-Sequences)
 
