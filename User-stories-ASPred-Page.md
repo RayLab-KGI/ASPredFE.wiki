@@ -1,7 +1,7 @@
 
 [Registration](https://github.com/RayLab-KGI/ASPredFE/wiki/Registration)
 
-[Login](https://github.com/ToyokoLabs/aspredFE/wiki/Login)
+[Login](https://github.com/RayLab-KGI/ASPredFE/wiki/Login)
 
 [Navigation](https://github.com/ToyokoLabs/aspredFE/wiki/Navigation)
 
