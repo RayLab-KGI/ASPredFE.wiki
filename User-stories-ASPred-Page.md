@@ -5,6 +5,6 @@
 
 [Navigation](https://github.com/RayLab-KGI/ASPredFE/wiki/Navigation)
 
-[Submit Sequences](https://github.com/ToyokoLabs/aspredFE/wiki/Submit-Sequences)
+[Submit Sequences](https://github.com/RayLab-KGI/ASPredFE/wiki/Submit-Sequences)
 
 [View Submissions](https://github.com/ToyokoLabs/aspredFE/wiki/View-Submissions)
