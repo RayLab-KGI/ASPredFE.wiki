@@ -22,8 +22,8 @@ As a new user, I want to create an account so that I can access the ASPred analy
 
 - The system should require an **email** verification.
 
-![registe-login](https://github.com/ToyokoLabs/aspredFE/blob/main/images/regiter-login.png)
+![registe-login](https://github.com/RayLab-KGI/ASPredFE/blob/main/images/regiter-login.png)
 
-![Register](https://github.com/ToyokoLabs/aspredFE/blob/main/images/register.png)
+![Register](https://github.com/RayLab-KGI/ASPredFE/blob/main/images/register.png)
 
-![verification](https://github.com/ToyokoLabs/aspredFE/blob/main/images/email-verification.png)
+![verification](https://github.com/RayLab-KGI/ASPredFE/blob/main/images/email-verification.png)
