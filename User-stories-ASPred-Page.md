@@ -7,4 +7,4 @@
 
 [Submit Sequences](https://github.com/RayLab-KGI/ASPredFE/wiki/Submit-Sequences)
 
-[View Submissions](https://github.com/ToyokoLabs/aspredFE/wiki/View-Submissions)
+[View Submissions](https://github.com/RayLab-KGI/ASPredFE/wiki/View-Submissions)
