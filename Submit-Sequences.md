@@ -19,6 +19,6 @@ As a logged-in user on the "Submit Sequences" page, I want to submit an amino ac
 
 - Upon successful submission, a **confirmation message** should appear in the **View Submissions** page, indicating that "Your sequence has been submitted successfully".
 
-![submit](https://github.com/ToyokoLabs/aspredFE/blob/main/images/submit.png)
+![submit](https://github.com/RayLab-KGI/ASPredFE/blob/main/images/submit.png)
 
-![error](https://github.com/ToyokoLabs/aspredFE/blob/main/images/error.png)
+![error](https://github.com/RayLab-KGI/ASPredFE/blob/main/images/error.png)
