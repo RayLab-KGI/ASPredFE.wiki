@@ -13,4 +13,4 @@ As a logged-in user, I want to see two options: "Submit Sequences" and "View Sub
 
 - The interface should be **user-friendly**.
 
-![](https://github.com/ToyokoLabs/aspredFE/blob/main/images/welcome.png)
+![](https://github.com/RayLab-KGI/ASPredFE/blob/main/images/welcome.png)
